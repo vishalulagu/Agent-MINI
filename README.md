@@ -125,7 +125,7 @@ Type `/` in the CLI to see interactive autocomplete suggestions powered by `prom
 #### Option A: Automated Setup (Windows)
 1. Clone the repository:
    ```powershell
-   git clone https://github.com/Vishal-aiuser/Agent-MINI.git
+   git clone https://github.com/Vishalulagu/Agent-MINI.git
    cd Agent-MINI
    ```
 2. Double-click `setup.bat` (or run in terminal):
