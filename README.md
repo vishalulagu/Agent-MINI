@@ -22,6 +22,12 @@
 
 **Agent MINI** is an intelligent, tool-augmented CLI software engineer and desktop assistant. Built with an autonomous reasoning loop, self-healing reflection, strict sandbox workspace isolation, and Human-in-the-Loop safety guardrails, Agent MINI can research the web, scaffold complete multi-file codebases, execute terminal tasks, inspect files, and interact with the local operating system—all through an interactive, responsive terminal UI.
 
+## 🎬 Demo
+
+<p align="center">
+  <img src="assets/agent-mini-demo.gif" alt="Agent MINI demo — storage check, Desktop listing with guardrail approval, and PDF generation" width="800"/>
+</p>
+
 ---
 
 ## ✨ Key Features
